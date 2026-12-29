@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Torch Dimmer</string>
+    <string name="tap_label">Torch: tap to brighten</string>
+    <string name="bar_label">Torch: brightness buttons</string>
+    <string name="tap_desc">Flashlight. Tap to turn on dim, tap again to brighten.</string>
+    <string name="bar_desc">Flashlight off and brightness buttons.</string>
+</resources>

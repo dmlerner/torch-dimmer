@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:padding="4dp">
+    <ImageView android:id="@+id/bg" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:src="@drawable/tile_bg" android:scaleType="fitXY" android:tint="#FF2B2B2B" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center">
+        <ImageView android:id="@+id/icon" android:layout_width="28dp" android:layout_height="28dp"
+            android:src="@drawable/ic_flashlight_off" android:tint="#FF9E9E9E"
+            android:contentDescription="@string/app_name" />
+        <TextView android:id="@+id/dots" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="7sp" android:letterSpacing="0.1" android:text="○○○○○○" android:textColor="#FF9E9E9E" />
+    </LinearLayout>
+</FrameLayout>
